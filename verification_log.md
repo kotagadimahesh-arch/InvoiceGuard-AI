@@ -27,3 +27,4 @@
 ## Conclusion
 
 The five test scenarios were completed successfully after correcting the vendor extraction pattern. The application is a prototype and requires additional testing with different invoice layouts before production use.
+| 6 | Messy invoice layout | INV-1005 | Extract details and validate amount | Vendor extracted, Amount MATCH, NEW INVOICE | PASS |
