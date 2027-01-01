@@ -14,8 +14,7 @@
 | 2 | Duplicate invoice | INV-1001 uploaded again | Duplicate detected | DUPLICATE INVOICE – Manual Review Required | PASS |
 | 3 | Amount mismatch | INV-1002 | Manual Review | Amount MISMATCH – Manual Review Required | PASS |
 | 4 | Missing due date | INV-1003 | Manual Review | Due Date Not Found – Manual Review Required | PASS |
-| 5 | Different vendor | INV-1004 | Vendor extracted correctly | Sunrise Office Solutions Pvt Ltd – Verification Passed | PASS |
-
+| 5 | | 6 | Messy invoice layout | INV-1005 | Extract details and validate amount | SUNRISE OFFICE SOLUTIONS PVT LTD – Amount MATCH – NEW INVOICE | PASS |
 ## Test Observations
 
 1. The application successfully extracted invoice details from the sample PDFs.
