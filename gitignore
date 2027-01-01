@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+invoices.db
+.venv/
+venv/
+.env
